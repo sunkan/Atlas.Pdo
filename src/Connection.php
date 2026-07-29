@@ -291,6 +291,9 @@ class Connection
         return $sth->fetchAll(PDO::FETCH_KEY_PAIR);
     }
 
+	/**
+	 * @return scalar
+	 */
     public function fetchValue(
         string $statement,
         array $values = [],
